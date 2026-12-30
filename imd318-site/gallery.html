@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="[Your Full Name]">
+<meta name="description" content="Personal resume website of Muhammad Fakhruddin - IMD318 project.">
+<title>Gallery | Muhammad Fakhruddin - IMD318</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+<!-- Navigation bar -->
+<header class="nav"><div class="wrap bar">
+ <a class="logo" href="index.html"><span class="mk">&#9650;</span>DYN</a>
+ <nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="experience.html">Experience</a></li><li><a href="education.html">Education</a></li><li><a href="skills.html">Skills</a></li><li><a href="family.html">Family</a></li><li><a href="gallery.html" class="on" aria-current="page">Gallery</a></li><li><a href="reflection.html">Reflection</a></li></ul></nav>
+ <div class="act"><a class="contact" href="contact.html">Contact Me</a>
+ <button id="darkmode" type="button">Light mode</button><button id="textonly" type="button">Text-only</button>
+ <button id="burger" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button></div>
+</div></header>
+<main class="wrap">
+<section class="sec"><p class="eye">&#8725; Moments</p><h1>Gallery</h1>
+<p id="filters"><button type="button" data-f="all">Campus</button> <button type="button" data-f="travel">Vacation</button> <button type="button" data-f="campus">Golf</button> <button type="button" data-f="hobby">View</button></p>
+<div class="grid"><figure data-cat="travel"><img src="images/gallery photo 1.jpg" alt="Photo 1"><figcaption>Campus Life</figcaption></figure><figure data-cat="campus"><img src="images/gallery photo 2.jpg" alt="Photo 2"><figcaption>Pulau Redang Vacation</figcaption></figure><figure data-cat="hobby"><img src="images/gallery photo 3.jpg" alt="Photo 3"><figcaption>Golf</figcaption></figure><figure data-cat="travel"><img src="images/gallery photo 4.jpg" alt="Photo 4"><figcaption>View</figcaption></figure></div>
+<h2>Video</h2>
+<!-- Put your video in the media folder and name it video.mp4 -->
+<video controls poster="images/cover video.png"><source src="media/sunset.mp4" type="video/mp4">Your browser does not support video.</video>
+<h2>Image map</h2><p>Click a block to jump to another page:</p>
+<img src="images/map.svg" usemap="#nav" alt="Clickable map: Education, Experience, Family" width="600" height="160">
+<map name="nav"><area shape="rect" coords="0,0,200,160" href="education.html" alt="Education"><area shape="rect" coords="200,0,400,160" href="experience.html" alt="Experience"><area shape="rect" coords="400,0,600,160" href="family.html" alt="Family"></map></section>
+</main>
+<!-- Statement of ownership and dates -->
+<footer class="wrap"><div class="foot3">
+ <div>Designed and coded by Muhammad Fakhruddin bin Ali Mustaffa</div>
+ <div>UiTM ID 2024431722 | Class JSI1105E | &copy; 2026</div>
+ <div>Created 11 Nov 2026 | Updated <span id="upd"></span> | <span id="clock"></span> | <a href="contact.html">Contact</a></div>
+</div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
